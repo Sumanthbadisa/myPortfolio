@@ -1,0 +1,53 @@
+.profiles {
+  background-color: var(--bg-color);
+}
+
+.profiles-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.profile-card {
+  background-color: var(--card-bg);
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  padding: 2.5rem;
+  text-align: center;
+  min-width: 280px;
+  transition: var(--transition);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-decoration: none;
+}
+
+.profile-card:hover {
+  transform: translateY(-8px);
+  border-color: var(--hover-color, var(--accent-color));
+  box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+}
+
+.profile-icon {
+  font-size: 3.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.profile-card h3 {
+  color: #fff;
+  margin-bottom: 0.8rem;
+  font-size: 1.5rem;
+}
+
+.profile-card p {
+  color: var(--text-muted);
+  font-size: 1rem;
+  transition: var(--transition);
+  font-weight: 500;
+}
+
+.profile-card:hover p {
+  color: var(--hover-color, var(--accent-color));
+}
